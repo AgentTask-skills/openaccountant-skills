@@ -7,9 +7,14 @@ Free, open-source financial skills for AI agents. Works with [Wilson CLI](https:
 
 ## Install
 
-**Claude Code**
+**Any agent** (Claude Code, Cursor, Codex, Wilson, 40+ more)
 ```bash
-/plugin install openaccountant/skills
+npx skills add openaccountant/skills
+```
+
+Install a single skill:
+```bash
+npx skills add openaccountant/skills --skill tax-prep
 ```
 
 **Wilson CLI** (auto-discovered)
@@ -17,7 +22,12 @@ Free, open-source financial skills for AI agents. Works with [Wilson CLI](https:
 git clone https://github.com/openaccountant/skills.git ~/.openaccountant/skills
 ```
 
-**Any agent** — copy any `SKILL.md` file to your agent's skills directory.
+**Browse available skills**
+```bash
+npx skills add openaccountant/skills --list
+```
+
+See all 44 skills on [skills.sh](https://skills.sh/openaccountant/skills).
 
 ## Skills
 
