@@ -1,13 +1,13 @@
 # Open Accountant Skills
 
-Free, open-source financial skills for AI agents. Works with [Wilson CLI](https://github.com/openaccountant/cli), Claude Code, OpenAI Codex, [Pi](https://github.com/badlogic/pi-mono), [OpenCode](https://opencode.ai), Cursor, [Impeccable](https://github.com/pbakaus/impeccable), Paperclip, Gemini CLI, and any agent that supports SKILL.md files.
+Free, open-source financial skills for AI agents. Works with [Wilson CLI](https://github.com/openaccountant/cli), Claude Code, Cursor, OpenAI Codex, Gemini CLI, GitHub Copilot, [Pi](https://github.com/badlogic/pi-mono), [OpenCode](https://opencode.ai), Kiro, Trae, Rovo Dev, Paperclip, and any agent that supports SKILL.md files.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 ## Install
 
-**Any agent** (Claude Code, Codex, Pi, OpenCode, Cursor, Impeccable, 40+ more)
+**Any agent** (Claude Code, Cursor, Codex, Gemini CLI, Copilot, Pi, OpenCode, Kiro, Trae, Rovo Dev)
 ```bash
 npx skills add openaccountant/skills
 ```
@@ -36,17 +36,21 @@ See all 44 skills on [skills.sh](https://skills.sh/openaccountant/skills) or [op
 
 ### Platform compatibility
 
-| Platform | Discovery path | Install method |
-|----------|---------------|----------------|
-| Claude Code | `.claude/skills/`, `~/.claude/skills/` | `npx skills add` |
-| OpenAI Codex | `.agents/skills/` | `npx skills add` |
-| Pi | `~/.pi/agent/skills/` | `pi install git:...` |
-| OpenCode | `.opencode/skills/`, `.claude/skills/` | `npx skills add` |
-| Cursor | `.cursor/skills/` | `npx skills add` |
-| Impeccable | `.claude/skills/` (shared with Claude Code) | `npx skills add` |
-| Gemini CLI | `.gemini/skills/` | `npx skills add` |
-| Paperclip | Via adapter | `npx paperclipai company import` |
-| Wilson CLI | `~/.openaccountant/skills/` | `git clone` or `wilson skills install` |
+| Platform | Config dir | Discovery path | Fallback |
+|----------|-----------|----------------|----------|
+| Claude Code | `.claude/` | `.claude/skills/`, `~/.claude/skills/` | — |
+| Cursor | `.cursor/` | `.cursor/skills/` | `.agents/`, `.claude/`, `.codex/` |
+| OpenAI Codex | `.agents/` | `.agents/skills/`, `~/.codex/skills/` | — |
+| Gemini CLI | `.gemini/` | `.gemini/skills/` | `.agents/` |
+| GitHub Copilot | `.agents/` | `.github/skills/`, `.agents/skills/` | `.claude/` |
+| Pi | `.pi/` | `~/.pi/agent/skills/` | `.agents/` |
+| OpenCode | `.opencode/` | `.opencode/skills/` | `.agents/`, `.claude/` |
+| Kiro | `.kiro/` | `.kiro/skills/` | — |
+| Trae | `.trae/` | `.trae/skills/` | — |
+| Trae (China) | `.trae-cn/` | `.trae-cn/skills/` | — |
+| Rovo Dev | `.rovodev/` | `.rovodev/skills/`, `~/.rovodev/skills/` | — |
+| Paperclip | Via adapter | `~/.openaccountant/skills/` | — |
+| Wilson CLI | — | `~/.openaccountant/skills/` | — |
 
 ## Skills
 

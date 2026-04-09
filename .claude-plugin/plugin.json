@@ -9,12 +9,15 @@
   ],
   "platforms": [
     "claude-code",
+    "cursor",
     "openai-codex",
+    "gemini-cli",
+    "github-copilot",
     "pi",
     "opencode",
-    "cursor",
-    "impeccable",
-    "gemini-cli",
+    "kiro",
+    "trae",
+    "rovo-dev",
     "paperclip",
     "wilson"
   ]
