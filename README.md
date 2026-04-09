@@ -1,13 +1,13 @@
 # Open Accountant Skills
 
-Free, open-source financial skills for AI agents. Works with [Wilson CLI](https://github.com/openaccountant/cli), Claude Code, Cursor, Codex, Paperclip, and any agent that supports SKILL.md files.
+Free, open-source financial skills for AI agents. Works with [Wilson CLI](https://github.com/openaccountant/cli), Claude Code, OpenAI Codex, [Pi](https://github.com/badlogic/pi-mono), [OpenCode](https://opencode.ai), Cursor, [Impeccable](https://github.com/pbakaus/impeccable), Paperclip, Gemini CLI, and any agent that supports SKILL.md files.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 ## Install
 
-**Any agent** (Claude Code, Cursor, Codex, Wilson, 40+ more)
+**Any agent** (Claude Code, Codex, Pi, OpenCode, Cursor, Impeccable, 40+ more)
 ```bash
 npx skills add openaccountant/skills
 ```
@@ -15,6 +15,11 @@ npx skills add openaccountant/skills
 Install a single skill:
 ```bash
 npx skills add openaccountant/skills --skill tax-prep
+```
+
+**Pi**
+```bash
+pi install git:github.com/openaccountant/skills
 ```
 
 **Wilson CLI** (auto-discovered)
@@ -27,7 +32,21 @@ git clone https://github.com/openaccountant/skills.git ~/.openaccountant/skills
 npx skills add openaccountant/skills --list
 ```
 
-See all 44 skills on [skills.sh](https://skills.sh/openaccountant/skills).
+See all 44 skills on [skills.sh](https://skills.sh/openaccountant/skills) or [openaccountant.ai/skills](https://openaccountant.ai/skills).
+
+### Platform compatibility
+
+| Platform | Discovery path | Install method |
+|----------|---------------|----------------|
+| Claude Code | `.claude/skills/`, `~/.claude/skills/` | `npx skills add` |
+| OpenAI Codex | `.agents/skills/` | `npx skills add` |
+| Pi | `~/.pi/agent/skills/` | `pi install git:...` |
+| OpenCode | `.opencode/skills/`, `.claude/skills/` | `npx skills add` |
+| Cursor | `.cursor/skills/` | `npx skills add` |
+| Impeccable | `.claude/skills/` (shared with Claude Code) | `npx skills add` |
+| Gemini CLI | `.gemini/skills/` | `npx skills add` |
+| Paperclip | Via adapter | `npx paperclipai company import` |
+| Wilson CLI | `~/.openaccountant/skills/` | `git clone` or `wilson skills install` |
 
 ## Skills
 
